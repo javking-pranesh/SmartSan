@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import Navbar from '../components/layout/Navbar';
 
 const Home = () => {
   return (
@@ -11,24 +12,8 @@ const Home = () => {
           <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-green-400 rounded-full filter blur-3xl"></div>
         </div>
 
-        {/* Navbar */}
-        <nav className="relative z-10 bg-white/80 backdrop-blur-sm border-b border-gray-200">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="flex justify-between items-center h-16">
-              <div className="flex items-center">
-                <span className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-green-600">
-                  SmartSan
-                </span>
-              </div>
-              <div className="hidden md:flex items-center space-x-8">
-                <Link to="/" className="text-gray-700 hover:text-blue-600 transition">Home</Link>
-                <Link to="/dashboard" className="text-gray-700 hover:text-blue-600 transition">Dashboard</Link>
-                <Link to="/analytics" className="text-gray-700 hover:text-blue-600 transition">Analytics</Link>
-                <Link to="/future" className="text-gray-700 hover:text-blue-600 transition">Future Scope</Link>
-              </div>
-            </div>
-          </div>
-        </nav>
+        {/* Use Navbar component */}
+        <Navbar />
 
         {/* Hero Content */}
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28">
