@@ -11,7 +11,7 @@ const Home = () => {
           <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-green-400 rounded-full filter blur-3xl"></div>
         </div>
 
-        {/* Navbar placeholder - will be separate component later */}
+        {/* Navbar */}
         <nav className="relative z-10 bg-white/80 backdrop-blur-sm border-b border-gray-200">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="flex justify-between items-center h-16">
@@ -22,7 +22,7 @@ const Home = () => {
               </div>
               <div className="hidden md:flex items-center space-x-8">
                 <Link to="/" className="text-gray-700 hover:text-blue-600 transition">Home</Link>
-                <Link to="/facility" className="text-gray-700 hover:text-blue-600 transition">Facility</Link>
+                <Link to="/dashboard" className="text-gray-700 hover:text-blue-600 transition">Dashboard</Link>
                 <Link to="/analytics" className="text-gray-700 hover:text-blue-600 transition">Analytics</Link>
                 <Link to="/future" className="text-gray-700 hover:text-blue-600 transition">Future Scope</Link>
               </div>
@@ -35,7 +35,7 @@ const Home = () => {
           <div className="text-center">
             {/* Badge */}
             <span className="inline-block px-4 py-2 rounded-full bg-blue-100 text-blue-700 text-sm font-semibold mb-6">
-              🏆 
+              🏆 Ideathon Project 2024
             </span>
             
             {/* Main Title */}
@@ -55,10 +55,10 @@ const Home = () => {
             {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link 
-                to="/facility" 
+                to="/dashboard" 
                 className="px-8 py-4 bg-gradient-to-r from-blue-600 to-green-600 text-white font-semibold rounded-xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300"
               >
-                View Live Facility →
+                View Live Dashboard →
               </Link>
               <Link 
                 to="/future" 
