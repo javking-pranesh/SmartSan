@@ -20,7 +20,7 @@ const Home = () => {
           <div className="text-center">
             {/* Badge */}
             <span className="inline-block px-4 py-2 rounded-full bg-blue-100 text-blue-700 text-sm font-semibold mb-6">
-              🏆 Ideathon Project 2024
+              
             </span>
             
             {/* Main Title */}
@@ -154,8 +154,8 @@ const Home = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-4 gap-8 text-center">
             <div>
-              <div className="text-4xl font-bold text-blue-600 mb-2">₹2,500</div>
-              <div className="text-gray-600">Prototype Cost</div>
+              <div className="text-4xl font-bold text-blue-600 mb-2">Smart Alerts</div>
+              <div className="text-gray-600">Real-Time Maintenance Alerts</div>
             </div>
             <div>
               <div className="text-4xl font-bold text-green-600 mb-2">5</div>
@@ -180,7 +180,7 @@ const Home = () => {
             <div className="text-2xl font-bold mb-4">SmartSan</div>
             <p className="text-gray-400 mb-6">Building smarter, cleaner communities through IoT innovation</p>
             <div className="text-sm text-gray-500">
-              © 2024 SmartSan Ideathon Project. All rights reserved.
+              © 2026 SmartSan Ideathon Project. All rights reserved.
             </div>
           </div>
         </div>

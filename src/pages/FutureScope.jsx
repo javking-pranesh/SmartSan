@@ -349,7 +349,7 @@ const FutureScope = () => {
             ← Back to Dashboard
           </Link>
           <div className="text-sm text-gray-500">
-            Strategic Roadmap v2.0 • Last updated 2024
+            Strategic Roadmap v2.0 • Last updated 2026
           </div>
         </div>
       </div>
